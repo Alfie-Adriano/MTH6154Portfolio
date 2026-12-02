@@ -60,6 +60,9 @@ $F_T=S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}$
 The sterling rate shows the cost of financing the purchase, whilst the euro shows the interest that is earned on the euros that are held until the delivery.
 
 
+[See Example 1](#example-1-share-purchase-in-an-ai-data-centre-cooling-company)
+
+
 ### Options and their payoffs
 
 An option gives its buyer the right to trade an asset at a strike price $K$. The buyer pays an upfront premium for this choice and can let the option expire if exercising it would be unfavourable.
@@ -75,6 +78,12 @@ $\text{Put payoff}=(K-S_T)^+=\max(K-S_T,0).$
 A European option is one that can be exercised only at expiry. An American option however can be exercised at any time up to and including expiry.
 
 The stated formulae give the long position’s payoff per unit before accounting for the premium. A short position means writing or selling the option meaning its payoff is the negative of the buyer's payoff. For several units, multiply by the number covered.
+
+
+[See Example 2](#example-2-a-call-option-on-a-london-frozen-yoghurt-franchise)
+
+
+[See Example 3](#example-3-shares-in-a-california-rail-company)
 
 
 ### Put-call parity
@@ -96,6 +105,9 @@ The relationship follows by comparing two portfolios.
 Both portfolios are worth $\max(S_T,K)$ at expiry so no arbitrage requires them to have the same price today. If the call price and the share price and discount factor are known, parity lets us calculate the matching put price and vice versa.
 
 
+[See Example 4](#example-4-pricing-a-put-on-an-ai-research-company)
+
+
 ### Sensitivity to the share price (delta)
 
 Delta is used to measure how much an options price changes when the current share price changes, when holding the other inputs fixed:
@@ -111,6 +123,9 @@ For European options on a non dividend paying share, differentiate put call pari
 $C+KD(T)=P+S\quad\Longrightarrow\quad\boxed{\Delta_C=\Delta_P+1}.$
 
 Delta also helps manage risk. If we hold $-\Delta_C$ shares alongside one call offsets its sensitivity to a small share price move at that moment is offset. As Delta changes the holding may also need adjusting.
+
+
+[See Example 5](#example-5-measuring-delta-for-a-streaming-company)
 
 
 ## My example
@@ -356,3 +371,45 @@ As an example, if the call delta is $0.6$ the matching put delta is $0.6-1=-0.4$
 
 
 ## Spreadsheet
+
+
+[Download the Lesson 6 spreadsheet](../spreadsheets/06-Derivatives.xlsx)
+
+### Sheet 1: Payoffs
+
+**What it does**
+Calculates and plots the payoffs of calls, puts, a short forward and a strap at different share prices at expiry.
+
+
+**Inputs**
+The named cells in B3:B11 contain the strikes, forward price and quantities. The starting positions are 3 calls with strike £40, 2 puts with strike £100, and a forward to sell 2 shares at £80. The strap combines 5 puts and 10 calls, all with strike £50.
+
+
+**How it works**
+- Rows 15–27 test expiry prices from £0 to £120. Calls use CallN*MAX(S_T-CallK,0) and puts use PutN*MAX(PutK-S_T,0). The short forward uses FwdN*(FwdF-S_T), giving a negative payoff when the share price exceeds the agreed selling price.
+
+- The strap adds its put and call payoffs. Its chart reaches zero at £50 and rises on either side, more steeply above £50 because the portfolio contains twice as many calls as puts. These are payoffs before accounting for option premiums.
+
+
+**Link to the lesson**
+The sheet applies Forward contracts and the forward price and Options and their payoffs, using the positions from Exercises 2 and 6.
+
+
+###Sheet 2: Put call parity
+
+
+**What it does**
+Uses put-call parity to infer an interest rate and calculate a put price. It also shows the relationship between call and put delta.
+
+
+**Inputs**
+The first block uses $S_0=£12$, $C=£12.50$, $P=£14.50$, $K=£30$ and $T=10$ years. The second uses $S_0=£271$, $K=£280$, $C=£22$, $r=4\%$ and $T=1$ year. The delta calculation starts with a call delta of 0.60.
+
+
+**How it works**
+- The first block finds the present value of the strike as $P+S_0-C=£14$. It then calculates the continuously compounded rate using -LN(14/30)/10, giving 7.6214%. Substituting this rate into parity gives £26.50 on both sides, with a difference of zero.
+- The second block calculates $P=C+Ke^{-rT}-S_0$, giving a put price of £20.02. The delta calculation uses $\Delta_P=\Delta_C-1$, so a call delta of 0.60 gives a put delta of −0.40.
+
+
+**Link to the lesson**
+The sheet connects Put call parity and sensitivity to the share price (delta) with Examples 4 and 5. It also reproduces Exercise 4 and the delta relationship proved in Exercise 7, assuming European options on a non-dividend paying share.
