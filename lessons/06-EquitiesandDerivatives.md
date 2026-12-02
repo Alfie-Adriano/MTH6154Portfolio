@@ -303,5 +303,56 @@ The company fixes its sterling purchase cost today and the bank’s euro deposit
 
 ### Exercise 7
 
+he prices of a call and a put depend on the current share price $S$, as well as their strike, expiry and other market inputs. Their sensitivities to $S$ are called delta:
+
+$\Delta_C=\frac{\partial C}{\partial S},\qquad\Delta_P=\frac{\partial P}{\partial S}.$
+
+(a) Explain intuitively the signs of the two deltas.
+
+(b) Differentiate put-call parity to find a relationship between them.
+
+
+<details>
+<summary>Show hint</summary>
+
+For part (a) think about how a rising share price affects the right to buy or sell at a fixed strike. 
+For part (b) differentiate with respect to $S$ whilst holding the strike, expiry and interest rate fixed.
+
+</details>
+
+
+<details>
+<summary>Show part a</summary>
+
+A higher share price makes the right to buy at the fixed strike more valuable meaning the call price increases or stays unchanged:
+
+$\Delta_C\ge0$
+
+A higher share price makes the right to sell at the fixed strike less valuable so the put price decreases or stays unchanged:
+
+$\Delta_P\le0$
+
+</details>
+
+
+<details>
+<summary>Show part b</summary>
+
+For European options on a non-dividend paying share with the same strike and expiry put-call parity is calculated as:
+
+$C+KD(T)=P+S.$
+
+Differentiate both sides with respect to $S$. The discounted strike $KD(T)$ is constant when the other inputs are held fixed:
+
+$\frac{\partial C}{\partial S}+0=\frac{\partial P}{\partial S}+1.$
+
+Therefore:
+
+$\Delta_C=\Delta_P+1$
+
+As an example, if the call delta is $0.6$ the matching put delta is $0.6-1=-0.4$.
+
+</details>
+
 
 ## Spreadsheet
