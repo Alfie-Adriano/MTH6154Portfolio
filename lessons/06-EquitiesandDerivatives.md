@@ -230,6 +230,76 @@ For 100 calls each covering one share the estimated gain is £90. Selling short 
 
 ### Exercise 5
 
+A UK company must pay €10 million in six months and wants to fix the sterling cost today. 
+Let $S_t$ be the exchange rate in pounds per euro, and let $r_{\text{GBP}}$ and $r_{\text{EUR}}$ be the continuously compounded annual interest rates. Explain how a bank can hedge the transaction and derive the fair forward rate.
+
+a) Which exchange rate movement worries the company?
+
+b) What is the bank's hedge today?
+
+c) What is the bank's position at delivery?
+
+d) What is the fair forward rate?
+
+<details>
+<summary>Show hint</summary>
+
+Work backwards from €10 million the bank must deliver. How many euros must it deposit today to grow to that much?
+
+</details>
+
+
+<details>
+<summary>Show part a</summary>
+
+The company is concerned that $S_t$ will increase. Since the rate is quoted in pounds per euro an increase means more pounds are needed to buy the same €10 million.
+
+</details>
+
+
+<details>
+<summary>Show part b</summary>
+
+Set $T=0.5$. To have €10 million at delivery the bank deposits:
+
+$€10{,}000{,}000e^{-r_{\text{EUR}}T}.$
+
+Buying those euros costs:
+
+$£10{,}000{,}000S_0e^{-r_{\text{EUR}}T}.$
+
+The bank borrows this sterling amount and exchanges it for the euro deposit. The borrowing finances the deposit perfectly so its net initial cash flow is zero. A forward agreed at the fair rate also has zero initial value.
+
+</details>
+
+
+<details>
+<summary>Show part c</summary>
+
+The euro deposit has grown to €10 million, which the bank delivers to the company. Its sterling loan has grown to:
+
+$£10{,}000{,}000S_0e^{-r_{\text{EUR}}T}e^{r_{\text{GBP}}T}=£10{,}000{,}000S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}.$
+
+The company pays the bank $£10{,}000{,}000F_T$. The bank uses that payment to repay the loan.
+
+</details>
+
+
+<details>
+<summary>Show part d</summary>
+
+For the bank to break even the company’s sterling payment must equal the loan repayment being:
+
+$10{,}000{,}000F_T=10{,}000{,}000S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}.$
+
+Therefore, the fair forward rate in pounds per euro is:
+
+$\boxed{F_T=S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}},\qquad T=0.5.$
+
+The company fixes its sterling purchase cost today and the bank’s euro deposit and sterling loan cover the promised exchange at delivery.
+
+</details>
+
 
 ### Exercise 7
 
