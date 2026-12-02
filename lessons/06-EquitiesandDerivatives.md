@@ -124,15 +124,15 @@ What is the fair forward price and what is the fund’s payoff if the share pric
 
 The fair forward price per share is calculated as:
 
-$F_T=S_0e^{rT}=55e^{0.04(0.5)}\approx\boxed{£56.11}.$
+$F_T=S_0e^{rT}=55e^{0.04(0.5)}\approx£56.11.$
 
 We use the unrounded forward price the fund agrees to pay a total of:
 
-$5{,}000\left(55e^{0.02}\right)\approx\boxed{£280{,}555.37}.$
+$5{,}000\left(55e^{0.02}\right)\approx£280{,}555.37.$
 
 If shares are worth £60 each at delivery, the long forward payoff is:
 
-$5{,}000(S_T-K)=5{,}000\left(60-55e^{0.02}\right)\approx\boxed{£19{,}444.63}.$
+$5{,}000(S_T-K)=5{,}000\left(60-55e^{0.02}\right)\approx£19{,}444.63.$
 
 The fund will pay £280,555.37 for shares worth £300,000 at delivery but it must still complete the purchase if their market price falls below the agreed forward price.
 
@@ -149,13 +149,13 @@ $50\max(S_T-6.30,0).$
 
 If share price reaches £10 then the investor can buy shares worth £10 for £6.30 each, calculated as:
 
-$\text{Payoff}=50(10-6.30)=\boxed{£185}.$
+$\text{Payoff}=50(10-6.30)=£185.$
 
 Subtract the premium to get a £35 profit, ignoring interest on the premium.
 
 If share price falls to £5 the investor lets the option expire:
 
-$\text{Payoff}=50\max(5-6.30,0)=\boxed{£0}.$
+$\text{Payoff}=50\max(5-6.30,0)=£0.$
 
 The investor loses the £150 premium. The share price must exceed £9.30 at expiry to make a profit after the premium, ignoring interest.
 
@@ -172,7 +172,7 @@ $1{,}000\max(80-S_T,0).$
 
 If construction delays push the share price down to £60, the investor can exercise the puts and sell for £80 per share:
 
-$\text{Put payoff}=1{,}000(80-60)=\boxed{£20{,}000}.$
+$\text{Put payoff}=1{,}000(80-60)=£20{,}000.$
 
 The shares alone are worth £60,000, while the shares and puts together are worth £80,000. The investor’s loss is £5,000, the premium paid, ignoring interest.
 
@@ -183,7 +183,7 @@ The protection sets a minimum combined value of £80,000 at expiry, while allowi
 
 ### Example 4: Pricing a put on an AI research company
 
-A company researching biologically inspired AI methods for LLM's have shares trading at £271. A European call with a £280 strike and one year to expiry costs £22. The company doesn't pay dividends and interest rate is 4% compounded continuously.
+A company researching biologically inspired AI methods for LLMs has shares trading at £271. A European call with a £280 strike and one year to expiry costs £22. The company doesn't pay dividends and the interest rate is 4% compounded continuously.
 
 What is the fair price of a European put with the same strike and expiry?
 
@@ -197,7 +197,7 @@ $Ke^{-rT}=280e^{-0.04}\approx £269.02.$
 
 Substitute the values and round only at the end:
 
-$P=22+280e^{-0.04}-271\approx\boxed{£20.02}.$
+$P=22+280e^{-0.04}-271\approx£20.02.$
 
 The call plus cash that grows to £280 costs £291.02 today matching the cost of the put plus one share. Both portfolios pay $\max(S_T,280)$ at expiry.
 
@@ -214,13 +214,13 @@ $\Delta_C=\Delta_P+1.$
 
 The put’s delta is:
 
-$\Delta_P=0.60-1=\boxed{-0.40}.$
+$\Delta_P=0.60-1=-0.40.$
 
 If the share price rises from £45 to £46.50 we then multiply each delta by the £1.50 change:
 
-$\text{Change in call price}\approx0.60(1.50)=\boxed{£0.90},$
+$\text{Change in call price}\approx0.60(1.50)=£0.90,$
 
-$\text{Change in put price}\approx-0.40(1.50)=\boxed{-£0.60}.$
+$\text{Change in put price}\approx-0.40(1.50)=-£0.60.$
 
 For 100 calls each covering one share the estimated gain is £90. Selling short 60 shares would produce a £90 loss on the same move which offsets the calls’ gain. The holding may need adjusting as delta changes.
 
@@ -294,7 +294,7 @@ $10{,}000{,}000F_T=10{,}000{,}000S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}.$
 
 Therefore, the fair forward rate in pounds per euro is:
 
-$\boxed{F_T=S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T}},\qquad T=0.5.$
+$F_T=S_0e^{(r_{\text{GBP}}-r_{\text{EUR}})T},\qquad T=0.5.$
 
 The company fixes its sterling purchase cost today and the bank’s euro deposit and sterling loan cover the promised exchange at delivery.
 
