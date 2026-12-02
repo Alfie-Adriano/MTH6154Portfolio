@@ -12,11 +12,12 @@ module MTH6154 Financial Mathematics I.
 | 3 | Immunisation | [notes](lessons/03-Immunisation.md)| [xlsx](spreadsheets/03-Immunisation.xlsx) |
 | 4 | Bonds |[notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/04-Bonds.xlsx)|
 | 5 | Stochastic interest rates | [notes](lessons/05-StochasticRates.md) | [xlsx](spreadsheets/05-StochasticRates.xlsx) |
-| 6 | Equities and derivatives | | |
-| 8 | The arbitrage theorem | | |
-| 9 | One-period binomial model | | |
-| 10 | Multi-period binomial model | | |
-| 11 | Black–Scholes | | |
+| 6 | Equities and derivatives | [notes](lessons/06-Derivatives.md) | [xlsx](spreadsheets/06-Derivatives.xlsx) |
 
 ## AI use
-I used Claude AI to help me download and set up Github.
+I used AI for the following:
+
+- Help setting up Github
+- LaTeX formatting and spotting code errors
+- Excel guidance for formulae I typed in and correcting mistakes in code or numbers.
+- Proofreading numbers to check they aligned with my lecture notes
