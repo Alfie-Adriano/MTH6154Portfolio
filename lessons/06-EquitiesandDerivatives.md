@@ -395,7 +395,7 @@ The named cells in B3:B11 contain the strikes, forward price and quantities. The
 The sheet applies Forward contracts and the forward price and Options and their payoffs, using the positions from Exercises 2 and 6.
 
 
-###Sheet 2: Put call parity
+### Sheet 2: Put call parity
 
 
 **What it does**
