@@ -142,7 +142,7 @@ Imagine a gym chain, PureGym is planning to put £50,000 into a three year fixed
 
 What is the expected balance after three years?
 
-First we calculate our balance for each possible rate, for 3% with probability of 60% we calculate: $50{,}000(1.03)^3=$54{,}636.35$
+First we calculate our balance for each possible rate, for 3% with probability of 60% we calculate: $50{,}000(1.03)^3=54{,}636.35$
 
 For 6% with probability of 40% we calculate $50{,}000(1.06)^3=£59{,}550.80$
 
