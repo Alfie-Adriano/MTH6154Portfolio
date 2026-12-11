@@ -110,7 +110,7 @@ $s_T=V_T^{-1/T}-1.$
 
 Ergo, a coupon bond may use multiple spot rates to find the fair price (one for each payment date). Also it is worth noting as a comparison that its yield is a single rate that fits the whole bond price.
 
-[See Example 4](#example-4-using-spot-rates-to-fund-spacexs-thruster-upgrades)
+[See Example 4](#example-4-using-spot-rates-top-fund-spacexs-thruster-upgrades)
 
 
 ### Forward rates
@@ -175,7 +175,7 @@ Let us have Disney issue a two year bond with a face value of £17 million to fu
 
 What is the bond's yield to maturity?
 
-The annual coupon is $0.04(17,000,000) =$680,000$. The investor receives £680,000 after one year and £17.68 million after two years when Disney pays the final coupon and returns the face value. 
+The annual coupon is $0.04(17{,}000{,}000) =$680{,}000$. The investor receives £680,000 after one year and £17.68 million after two years when Disney pays the final coupon and returns the face value. 
 
 The yield $y$ makes those payments worth £16.32 million today:
 

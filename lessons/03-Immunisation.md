@@ -42,7 +42,7 @@ We use the derivative $V'(r)$ to see how quickly the present value changes, wher
 
 $V(r_0+\varepsilon)-V(r_0)\approx V'(r_0)\,\varepsilon$.
 
-[See Example 1](#example-1-rising-rates-effect-on-future-funding)
+[See Example 1](#example-1-rising-rates-affect-on-future-funding)
 
 
 ### Effective duration and duration
