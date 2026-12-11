@@ -277,7 +277,7 @@ The company is concerned that $S_t$ will increase. Since the rate is quoted in p
 
 Set $T=0.5$. To have €10 million at delivery the bank deposits:
 
-$€10{,}000{,}000e^{-r_{\text{EUR}}T}.$
+€$10{,}000{,}000e^{-r_{\text{EUR}}T}.$
 
 Buying those euros costs:
 

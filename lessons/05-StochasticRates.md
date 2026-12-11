@@ -144,7 +144,7 @@ What is the expected balance after three years?
 
 First we calculate our balance for each possible rate, for 3% with probability of 60% we calculate:
 
-$50,000(1.03)^3 =$54{,}636.35 £54{,}636.35$
+$50{,}000(1.03)^3 =$54{,}636.35 £54{,}636.35$
 
 For 6% with probability of 40% we calculate $50{,}000(1.06)^3=£59{,}550.80$
 
@@ -215,7 +215,7 @@ $\mathbb E[B_5]=340{,}000e^{0.25+0.001125/2}\approx£436{,}800.$
 
 To exceed £408,000 the deposit needs its growth factor to be above 1.20 (408,000/340,000=1.2). So we take logs and standardise as is below:
 
-$\mathbb P(B_5>408{,}000)=1-\Phi\left(\frac{\ln(1.20)-0.25}{\sqrt{0.001125}}\right)\approx97.8%.$
+$\mathbb P(B_5>408{,}000)=1-\Phi\left(\frac{\ln(1.20)-0.25}{\sqrt{0.001125}}\right)\approx0.978$ (97.8%).
 
 Using this model Pizza Express should finish £28,800 above its target with only a 2.2% chance of falling short.
 
@@ -225,7 +225,7 @@ Using this model Pizza Express should finish £28,800 above its target with only
 
 ### Exercise 3
 
-Let $X\sim\text{LogNormal}(\mu,\sigma^2)\), so \(X=e^Y\) with \(Y\sim\mathcal N(\mu,\sigma^2)$. 
+Let $X\sim\text{LogNormal}(\mu,\sigma^2)$, so $X=e^Y$ with $Y\sim\mathcal N(\mu,\sigma^2)$. 
 
 a) Explain why $X$ is not normally distributed and why a log normal distribution can be useful in modelling financial assets.
 
@@ -331,7 +331,7 @@ We use the independence again so that we are able to add the variances together.
 
 $\mathbb P\left(B_{10}>1.10\mathbb E[B_{10}]\right)=1-\Phi\left(\frac{\ln(1.10)+0.574-0.570}{\sqrt{0.008}}\right)$
 
-$\approx 1-\Phi(1.1103)\approx13.34%$
+$\approx 1-\Phi(1.1103)\approx0.1334$ (13.34%)
 
 </details>
 
