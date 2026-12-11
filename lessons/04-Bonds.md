@@ -175,7 +175,7 @@ Let us have Disney issue a two year bond with a face value of £17 million to fu
 
 What is the bond's yield to maturity?
 
-The annual coupon is $0.04(17{,}000{,}000)=$680{,}000$. The investor receives £680,000 after one year and £17.68 million after two years when Disney pays the final coupon and returns the face value. 
+The annual coupon is $0.04(17{,}000{,}000)=680{,}000$. The investor receives £680,000 after one year and £17.68 million after two years when Disney pays the final coupon and returns the face value.
 
 The yield $y$ makes those payments worth £16.32 million today:
 
