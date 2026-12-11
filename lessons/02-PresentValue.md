@@ -33,7 +33,7 @@
 
 - $a,b$: First and last exponents in a geometric sum.
 
-- $\sum\$: “Sum of”: add together the specified terms. 
+- $\sum$: “Sum of”: add together the specified terms. 
 
 - $e$: Euler’s number, approximately $2.71828$, used in continuous compounding. 
 
@@ -210,7 +210,7 @@ Ergo, the company needs to set aside less when compounding is more frequent. Whi
 
 ### Example 4: NPV of an investment
 
-For example, a derivatives trading firm takes bullish positions on US crude oil, meaning it expects to benefit from rising oil prices. The trades require $£550,000$ today and are expected to produce net cash receipts of $£370,000$ at the end of each of the next two years, including any recovery of the initial investment. The firm uses an annual discount rate of $4%$.
+For example, a derivatives trading firm takes bullish positions on US crude oil, meaning it expects to benefit from rising oil prices. The trades require £550,000 today and are expected to produce net cash receipts of £370,000 at the end of each of the next two years, including any recovery of the initial investment. The firm uses an annual discount rate of 4%.
 
 The initial outlay is already at today's value, whilst the expected future receipts must be discounted:
 
@@ -347,7 +347,7 @@ First we find the monthly rate
 
 $\frac{r}{12} = \frac{0.06}{12} = 0.005$
 
-The monthly interest rate comes out to be $0.5%$ which gives a monthly discount factor of $\frac{1}{1.005}$
+The monthly interest rate comes out to be 0.5% which gives a monthly discount factor of $\frac{1}{1.005}$
 
 Then we equate the loan to the present value of the repayments
 Where each monthly instalment is $A$. Since the first payment is one month away:
@@ -371,6 +371,7 @@ $A = \frac{12{,}000 \times 0.005}{1-(1.005)^{-36}} \approx \text{£}365.06$
 
 ## Spreadsheet
 
+[Download the Lesson 2 spreadsheet](../spreadsheets/02-PresentValue.xlsx)
 
 ### Sheet 1: NPV and IRR
 

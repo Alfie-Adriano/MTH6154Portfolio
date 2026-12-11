@@ -165,7 +165,7 @@ Meaning that Account A has the lower quoted rate but still produces slightly mor
 ### Example 3: Continuous compounding
 As an example, let us say that we have £1200 at 4% continuously compounded for two years.
 
-Where $B(2) = 1200\e^{0.04\times 2} \approx \text{£}1{,}299.94$
+Where $B(2) = 1200e^{0.04\times 2} \approx \text{£}1{,}299.94$
 
 However if we use annual compounding instead we get $B(2) = 1200\,(1.04)^2 = \text{£}1{,}297.92$.
 
