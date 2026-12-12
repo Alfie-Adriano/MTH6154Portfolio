@@ -17,7 +17,6 @@ module MTH6154 Financial Mathematics I.
 ## AI use
 I used AI for the following:
 
-- Help setting up Github
-- LaTeX formatting and spotting code errors
-- Excel guidance for formulae I typed in and correcting mistakes in code or numbers.
-- Proofreading numbers to check they aligned with my lecture notes
+- Spotting LaTeX code errors and teaching me at first the fundamental LaTeX code.
+- Excel guidance for specific formulae I used and correcting mistakes in code or numbers.
+- Proofreading/correcting wording.
